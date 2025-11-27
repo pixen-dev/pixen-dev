@@ -53,7 +53,7 @@ I am currently focused on expanding my cloud knowledge, particularly integrating
 I'm always open to connecting with fellow developers and discussing new opportunities!
 
 * 🔗 **LinkedIn:** [Insert your LinkedIn Profile URL Here]
-* ✉️ **Email:** [Your Professional Email Address]
+* ✉️ **Email:** [shamicyusa2010@gmail.com]
 * 🌐 **Portfolio/Website:** [Your Website URL]
 
 <br>
